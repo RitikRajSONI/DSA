@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/RitikRajSONI/DSA/tree/master/0036-valid-sudoku) |
+| [0063-unique-paths-ii](https://github.com/RitikRajSONI/DSA/tree/master/0063-unique-paths-ii) |
 | [0130-surrounded-regions](https://github.com/RitikRajSONI/DSA/tree/master/0130-surrounded-regions) |
 | [0198-house-robber](https://github.com/RitikRajSONI/DSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/RitikRajSONI/DSA/tree/master/0200-number-of-islands) |
@@ -498,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/RitikRajSONI/DSA/tree/master/0036-valid-sudoku) |
+| [0063-unique-paths-ii](https://github.com/RitikRajSONI/DSA/tree/master/0063-unique-paths-ii) |
 | [0130-surrounded-regions](https://github.com/RitikRajSONI/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/RitikRajSONI/DSA/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/RitikRajSONI/DSA/tree/master/0542-01-matrix) |
@@ -536,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/RitikRajSONI/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/RitikRajSONI/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0062-unique-paths](https://github.com/RitikRajSONI/DSA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/RitikRajSONI/DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/RitikRajSONI/DSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/RitikRajSONI/DSA/tree/master/0072-edit-distance) |
 | [0131-palindrome-partitioning](https://github.com/RitikRajSONI/DSA/tree/master/0131-palindrome-partitioning) |
