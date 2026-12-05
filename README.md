@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/RitikRajSONI/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RitikRajSONI/DSA/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/RitikRajSONI/DSA/tree/master/0130-surrounded-regions) |
+| [0174-dungeon-game](https://github.com/RitikRajSONI/DSA/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/RitikRajSONI/DSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/RitikRajSONI/DSA/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/RitikRajSONI/DSA/tree/master/0213-house-robber-ii) |
@@ -506,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/RitikRajSONI/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RitikRajSONI/DSA/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/RitikRajSONI/DSA/tree/master/0130-surrounded-regions) |
+| [0174-dungeon-game](https://github.com/RitikRajSONI/DSA/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/RitikRajSONI/DSA/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/RitikRajSONI/DSA/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/RitikRajSONI/DSA/tree/master/0695-max-area-of-island) |
@@ -550,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/RitikRajSONI/DSA/tree/master/0072-edit-distance) |
 | [0131-palindrome-partitioning](https://github.com/RitikRajSONI/DSA/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/RitikRajSONI/DSA/tree/master/0132-palindrome-partitioning-ii) |
+| [0174-dungeon-game](https://github.com/RitikRajSONI/DSA/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/RitikRajSONI/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/RitikRajSONI/DSA/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/RitikRajSONI/DSA/tree/master/0300-longest-increasing-subsequence) |
