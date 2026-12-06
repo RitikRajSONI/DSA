@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/RitikRajSONI/DSA/tree/master/0036-valid-sudoku) |
 | [0063-unique-paths-ii](https://github.com/RitikRajSONI/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RitikRajSONI/DSA/tree/master/0064-minimum-path-sum) |
+| [0120-triangle](https://github.com/RitikRajSONI/DSA/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/RitikRajSONI/DSA/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/RitikRajSONI/DSA/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/RitikRajSONI/DSA/tree/master/0198-house-robber) |
@@ -553,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/RitikRajSONI/DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/RitikRajSONI/DSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/RitikRajSONI/DSA/tree/master/0072-edit-distance) |
+| [0120-triangle](https://github.com/RitikRajSONI/DSA/tree/master/0120-triangle) |
 | [0131-palindrome-partitioning](https://github.com/RitikRajSONI/DSA/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/RitikRajSONI/DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0174-dungeon-game](https://github.com/RitikRajSONI/DSA/tree/master/0174-dungeon-game) |
