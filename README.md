@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/RitikRajSONI/DSA/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/RitikRajSONI/DSA/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/RitikRajSONI/DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/RitikRajSONI/DSA/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/RitikRajSONI/DSA/tree/master/0120-triangle) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/RitikRajSONI/DSA/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/RitikRajSONI/DSA/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/RitikRajSONI/DSA/tree/master/0127-word-ladder) |
 | [0229-majority-element-ii](https://github.com/RitikRajSONI/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/RitikRajSONI/DSA/tree/master/0242-valid-anagram) |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/RitikRajSONI/DSA/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RitikRajSONI/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/RitikRajSONI/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/RitikRajSONI/DSA/tree/master/0242-valid-anagram) |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RitikRajSONI/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/RitikRajSONI/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/RitikRajSONI/DSA/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/RitikRajSONI/DSA/tree/master/0072-edit-distance) |
 | [0127-word-ladder](https://github.com/RitikRajSONI/DSA/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/RitikRajSONI/DSA/tree/master/0131-palindrome-partitioning) |
