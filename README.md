@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/RitikRajSONI/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/RitikRajSONI/DSA/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/RitikRajSONI/DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3363-find-the-maximum-number-of-fruits-collected](https://github.com/RitikRajSONI/DSA/tree/master/3363-find-the-maximum-number-of-fruits-collected) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RitikRajSONI/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/RitikRajSONI/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3693-climbing-stairs-ii](https://github.com/RitikRajSONI/DSA/tree/master/3693-climbing-stairs-ii) |
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/RitikRajSONI/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1765-map-of-highest-peak](https://github.com/RitikRajSONI/DSA/tree/master/1765-map-of-highest-peak) |
 | [1992-find-all-groups-of-farmland](https://github.com/RitikRajSONI/DSA/tree/master/1992-find-all-groups-of-farmland) |
+| [3363-find-the-maximum-number-of-fruits-collected](https://github.com/RitikRajSONI/DSA/tree/master/3363-find-the-maximum-number-of-fruits-collected) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -605,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/RitikRajSONI/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RitikRajSONI/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2926-maximum-balanced-subsequence-sum](https://github.com/RitikRajSONI/DSA/tree/master/2926-maximum-balanced-subsequence-sum) |
+| [3363-find-the-maximum-number-of-fruits-collected](https://github.com/RitikRajSONI/DSA/tree/master/3363-find-the-maximum-number-of-fruits-collected) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RitikRajSONI/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/RitikRajSONI/DSA/tree/master/3693-climbing-stairs-ii) |
 ## Kosaraju's Algorithm
