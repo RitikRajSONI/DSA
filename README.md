@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0513-find-bottom-left-tree-value](https://github.com/RitikRajSONI/DSA/tree/master/0513-find-bottom-left-tree-value) |
 | [0542-01-matrix](https://github.com/RitikRajSONI/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/RitikRajSONI/DSA/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/RitikRajSONI/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/RitikRajSONI/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/RitikRajSONI/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/RitikRajSONI/DSA/tree/master/0743-network-delay-time) |
@@ -410,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/RitikRajSONI/DSA/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RitikRajSONI/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/RitikRajSONI/DSA/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/RitikRajSONI/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/RitikRajSONI/DSA/tree/master/0877-stone-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RitikRajSONI/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RitikRajSONI/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/RitikRajSONI/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/RitikRajSONI/DSA/tree/master/0513-find-bottom-left-tree-value) |
 | [0547-number-of-provinces](https://github.com/RitikRajSONI/DSA/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/RitikRajSONI/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/RitikRajSONI/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/RitikRajSONI/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/RitikRajSONI/DSA/tree/master/0743-network-delay-time) |
@@ -725,6 +728,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/RitikRajSONI/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/RitikRajSONI/DSA/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 ## Longest Common Subsequence
 |  |
